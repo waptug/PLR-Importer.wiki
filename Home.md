@@ -1,9 +1,9 @@
-# Welcome to the PLR-Importer wiki!
+**# Welcome to the PLR-Importer wiki!**
 
-Project Phases:
+## Project Phases:
 
-1. Get stand alone code working so it makes importable .csv files
-2. Make Drupal Module to directly import .txt file into Article Nodes.
+1. Get stand alone code working so it makes importable .csv files **DONE **4/15/2022****
+2. Make Drupal Module to directly import .txt file into Article Nodes Table - **Inprogress**
 3. Design import engine to allow plugin extensions that support different formats of .txt articles
 4. Design support for more file formats such as .docx and .md
 5. Design support for images, video and audio file uploads if included in folder.
